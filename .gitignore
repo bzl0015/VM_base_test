@@ -1,0 +1,11 @@
+# Compiled binaries
+runner/bin/
+
+# Packer output (VM images are too large for git)
+runner/build/packer/output-*/
+
+# Packer cache
+packer_cache/
+
+# OS files
+.DS_Store
